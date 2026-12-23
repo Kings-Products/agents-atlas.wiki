@@ -15,6 +15,8 @@ exclude:
 guides:
   path: wiki
   home: 4
+
+icon: docs/icon.svg
 ```
 
 ## Keys
@@ -24,6 +26,7 @@ guides:
 | `commands` | [Command rules](#command-rules) |
 | `exclude` | Paths from the root left out; `*` also matches `/`, and a folder takes what is inside it |
 | `guides` | [Guides](#guides) |
+| `icon` | [Icon](#icon) |
 
 Another key, a value of the wrong type or a file that cannot be read is a usage error (exit code 2).
 
@@ -50,3 +53,25 @@ Hand-written pages that become part of the site, see [Guides](Guides).
 |---|---|
 | `path` | Folder of Markdown, relative to the configuration file (required). In the repository's `agents-atlas.yml`, a folder inside the repository |
 | `home` | Guides shown on Home: `true`, `false` or a number from 1. Default: `4` |
+
+## Icon
+
+`icon` is an image that replaces the Agents Atlas icon in the browser tab and beside the site name.
+
+```yaml
+icon: docs/icon.svg
+```
+
+| Rule | Detail |
+|---|---|
+| Format | SVG or PNG; the content must match the extension |
+| Size | 50 KB (50,000 bytes) at most |
+| Path | Relative to the configuration file. In the repository's `agents-atlas.yml`, a file inside the repository, with no symbolic link |
+
+The image is embedded in the pages and is not a file of the site. In the sidebar it is drawn at 20 by 20
+pixels, so a square image that reads well at 16 pixels works best.
+
+An SVG may have colours for light and dark through `prefers-color-scheme`. Beside the site name they follow
+the theme picked on the site; in the browser tab they follow the browser.
+
+A file that is missing, empty, too large or of another format is a usage error (exit code 2) of `build`.
