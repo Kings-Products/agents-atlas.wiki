@@ -4,7 +4,9 @@
 
 | Page | Shows |
 |---|---|
-| Home | Totals, the command that adds the marketplace, and every plugin with its skills and agents. Search, filters by type and access, list or cards |
+| Home | Totals, the command that adds the marketplace, and every plugin with its skills and agents. With guides, a block of them above the search. Search, filters by type and access, list or cards |
+| Guides | With [guides](Guides): every one as a card, under its section |
+| Guide | The page, its index and the previous and next guide. The sidebar lists the guides instead of the plugins |
 | Plugin | Install commands, Map of who calls whom, skills, agents, permissions, evals that belong to no item |
 | Skill | What to say to use it, Flow, steps, what it touches, scripts, limits, files, evals, who uses it, the file itself |
 | Agent | Who calls it, what to check if you change it, what it receives and returns, tools, limits, evals, the file itself |
@@ -12,7 +14,7 @@
 | Icons | What each icon, colour and border means |
 
 A section with nothing to show is left out. The search of the sidebar (key `/`) covers plugins, skills,
-agents and scripts. Pages open dark; the button of the sidebar switches the theme and the browser
+agents, scripts and guides. Pages open dark; the button of the sidebar switches the theme and the browser
 remembers it.
 
 "Access" is what an item reaches outside the machine of the session, from the `tools` of the agents:

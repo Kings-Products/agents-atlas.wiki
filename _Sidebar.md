@@ -11,6 +11,7 @@
 - [[Calls and mentions|Calls]]
 - [[Writing skills and agents|Writing]]
 - [[Evals]]
+- [[Guides]]
 - [[Plugins in other repositories|External-plugins]]
 - [[Styles]]
 
