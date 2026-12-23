@@ -1,0 +1,22 @@
+**[[About this wiki|Home]]**
+
+- [[Home|Overview]]
+- [[Getting started|Getting-started]]
+- [[Publish on GitHub Pages|Publishing]]
+
+**Features**
+
+- [[What is read|Features]]
+- [[Pages and Flow|Pages]]
+- [[Calls and mentions|Calls]]
+- [[Writing skills and agents|Writing]]
+- [[Evals]]
+- [[Plugins in other repositories|External-plugins]]
+- [[Styles]]
+
+**Reference**
+
+- [[Command line|CLI]]
+- [[Configuration file|Configuration]]
+- [[JSON model|Model]]
+- [[Output folder|Output]]

@@ -1,0 +1,42 @@
+# Pages and Flow
+
+## Pages
+
+| Page | Shows |
+|---|---|
+| Home | Totals, the command that adds the marketplace, and every plugin with its skills and agents. Search, filters by type and access, list or cards |
+| Plugin | Install commands, Map of who calls whom, skills, agents, permissions, evals that belong to no item |
+| Skill | What to say to use it, Flow, steps, what it touches, scripts, limits, files, evals, who uses it, the file itself |
+| Agent | Who calls it, what to check if you change it, what it receives and returns, tools, limits, evals, the file itself |
+| Flow | The drawing of every plugin |
+| Icons | What each icon, colour and border means |
+
+A section with nothing to show is left out. The search of the sidebar (key `/`) covers plugins, skills,
+agents and scripts. Pages open dark; the button of the sidebar switches the theme and the browser
+remembers it.
+
+"Access" is what an item reaches outside the machine of the session, from the `tools` of the agents:
+`Browser`, `Email` or the name of another MCP server. A skill has the access of the agents it calls.
+`Files`, `Terminal`, `Web` and `Other` are not access: they show in the tools of an agent and in the
+permissions of its plugin, where an agent with no `tools` is listed as having every tool.
+
+## Flow
+
+| Element | Meaning |
+|---|---|
+| Columns | Scripts of other repositories, skills, agents |
+| Solid line with an arrow | A [call](Calls), or a script a skill runs |
+| Dashed line | Only a [mention](Calls) |
+| Click on a line | The lines of the files where it was written |
+| Click on a name | Its page |
+
+| Control | Does |
+|---|---|
+| Filter | Keeps what matches a name, a command or a file |
+| Drawing / List | The same lines as a drawing or as a list |
+| Show mentions | Adds the dashed lines, hidden at first |
+| Open all files | Lists the files of each skill in its node |
+| Plugin | Keeps one plugin |
+
+The filters stay in the address of the page, so it can be shared. Narrow windows show the list only. A
+plugin with more than 60 nodes in a column or more than 250 lines is only listed, and the page says so.

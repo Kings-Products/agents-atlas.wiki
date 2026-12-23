@@ -1,0 +1,40 @@
+# Output folder
+
+A build never deletes or overwrites a file it did not write.
+
+## Which folders are accepted
+
+| Folder given to `-o` | Result |
+|---|---|
+| Missing or empty | Accepted |
+| Holds an earlier build | Accepted and updated |
+| Holds other files and no `.agents-atlas.json` | Refused |
+| The repository folder, a copy given with `--plugin-path`, or one of their parents | Refused |
+| Holds a file the build reads (skill, agent, eval, configuration, style) | Refused |
+| Inside the repository, holding none of those (such as `docs/site`) | Accepted |
+
+A refusal exits with code 2 and changes nothing.
+
+## Rebuilding
+
+`.agents-atlas.json` lists every file the build wrote.
+
+| Case | What happens |
+|---|---|
+| A listed file the new build no longer has | Removed, then the folders left empty |
+| A file that is not listed, such as `CNAME` | Stays |
+| A file that is not listed where a new page would go | The build stops and names it |
+| A symbolic link where the site needs a file or folder | Reported, never written through |
+
+The site is rendered in a temporary folder first, so a page that fails to render changes nothing.
+
+## Files
+
+| File | Path |
+|---|---|
+| Home, Flow, Icons | `index.html`, `flow.html`, `icons.html` |
+| One per plugin, skill and agent | `plugins/<name>.html`, `skills/<name>.html`, `agents/<name>.html` |
+| Two skills or two agents with one name | `skills/<plugin>.<name>.html` |
+| Styles, scripts, fonts, licences, search data, icon | `assets/` |
+
+An empty `.nojekyll` is written too.
