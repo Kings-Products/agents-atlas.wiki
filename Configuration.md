@@ -11,6 +11,10 @@ commands:
     ignore: [help]
 exclude:
   - "plugins/*/drafts"
+
+guides:
+  path: wiki
+  home: 4
 ```
 
 ## Keys
@@ -19,6 +23,7 @@ exclude:
 |---|---|
 | `commands` | [Command rules](#command-rules) |
 | `exclude` | Paths from the root left out; `*` also matches `/`, and a folder takes what is inside it |
+| `guides` | [Guides](#guides) |
 
 Another key, a value of the wrong type or a file that cannot be read is a usage error (exit code 2).
 
@@ -36,3 +41,12 @@ A rule links the commands of another repository that your skills run, such as `s
 A command is the prefix and one lower case word, in inline code or a code block of a `SKILL.md`. Prose is
 not searched. Each command shows on the skill page, on Flow and in the search. The first rule to name a
 command wins.
+
+## Guides
+
+Hand-written pages that become part of the site, see [Guides](Guides).
+
+| Key | Content |
+|---|---|
+| `path` | Folder of Markdown, relative to the configuration file (required). In the repository's `agents-atlas.yml`, a folder inside the repository |
+| `home` | Guides shown on Home: `true`, `false` or a number from 1. Default: `4` |

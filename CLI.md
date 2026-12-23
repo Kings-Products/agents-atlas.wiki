@@ -27,8 +27,9 @@ agents-atlas build path/to/shop-plugins -o site
 | `--style` | `default`, or a CSS file loaded after the built-in one, see [Styles](Styles) |
 | `--site-name` | Title of the site. Default: the name of the marketplace or plugin |
 | `--base-url` | Makes every link and asset absolute under this prefix: `http(s)://...` or a path from `/`. Not needed to serve under a sub-path |
+| `--guides` | Folder of [guides](Guides); wins over `guides.path` of the configuration file |
 
-Files that could not be used are listed on stderr, then the number of pages.
+Files that could not be used, and guides left out, are listed on stderr, then the number of pages.
 
 ## inspect
 
@@ -49,4 +50,4 @@ agents-atlas inspect path/to/shop-plugins -o model.json
 |---|---|
 | 0 | Success, also when some files were skipped |
 | 1 | The output could not be written |
-| 2 | Usage error: not a folder, not a marketplace nor a plugin, invalid configuration or option, unusable output folder or style |
+| 2 | Usage error: not a folder, not a marketplace nor a plugin, invalid configuration or option, missing guides folder, unusable output folder or style |
