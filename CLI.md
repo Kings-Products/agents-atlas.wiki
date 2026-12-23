@@ -1,0 +1,52 @@
+# Command line
+
+```bash
+agents-atlas [--version] <command> <repo> [options]
+```
+
+| Command | Does |
+|---|---|
+| [`build`](#build) | Writes the reference site |
+| [`inspect`](#inspect) | Prints the repository as a [JSON model](Model) |
+
+`<repo>` is the folder of the marketplace or plugin. `agents-atlas <command> --help` shows the built-in
+help.
+
+## build
+
+```bash
+agents-atlas build path/to/shop-plugins -o site
+```
+
+| Option | Meaning |
+|---|---|
+| `-o`, `--output` | Folder of the site (required), see [Output folder](Output) |
+| `--plugin-path` | `NAME=PATH`, as in [`inspect`](#inspect) |
+| `--repository` | As in [`inspect`](#inspect) |
+| `--config` | As in [`inspect`](#inspect) |
+| `--style` | `default`, or a CSS file loaded after the built-in one, see [Styles](Styles) |
+| `--site-name` | Title of the site. Default: the name of the marketplace or plugin |
+| `--base-url` | Makes every link and asset absolute under this prefix: `http(s)://...` or a path from `/`. Not needed to serve under a sub-path |
+
+Files that could not be used are listed on stderr, then the number of pages.
+
+## inspect
+
+```bash
+agents-atlas inspect path/to/shop-plugins -o model.json
+```
+
+| Option | Meaning |
+|---|---|
+| `-o`, `--output` | Write the JSON to a file instead of stdout |
+| `--plugin-path` | `NAME=PATH`: local copy of a [plugin of another repository](External-plugins), repeatable |
+| `--repository` | `owner/name`, for links and install commands. Default: the `origin` remote on github.com, when `<repo>` is the root of its git repository |
+| `--config` | [Configuration file](Configuration). Default: `agents-atlas.yml` at the root of `<repo>` |
+
+## Exit codes
+
+| Code | Meaning |
+|---|---|
+| 0 | Success, also when some files were skipped |
+| 1 | The output could not be written |
+| 2 | Usage error: not a folder, not a marketplace nor a plugin, invalid configuration or option, unusable output folder or style |
