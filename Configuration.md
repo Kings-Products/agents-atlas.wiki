@@ -69,7 +69,8 @@ icon: docs/icon.svg
 | Path | Relative to the configuration file. In the repository's `agents-atlas.yml`, a file inside the repository, with no symbolic link |
 
 The image is embedded in the pages and is not a file of the site. In the sidebar it is drawn at 20 by 20
-pixels, so a square image that reads well at 16 pixels works best.
+pixels, so a square image that reads well at 16 pixels works best. Give an SVG a `viewBox`: without it, the drawing is
+not scaled.
 
 An SVG may have colours for light and dark through `prefers-color-scheme`. Beside the site name they follow
 the theme picked on the site; in the browser tab they follow the browser.

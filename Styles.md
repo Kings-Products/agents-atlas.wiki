@@ -21,7 +21,7 @@ A token set only in `:root` applies to both themes.
 |---|---|
 | `--bg`, `--panel`, `--raised`, `--hover`, `--line`, `--strong` | Surfaces and borders |
 | `--text`, `--soft`, `--muted`, `--accent` | Text and controls |
-| `--skill`, `--agent`, `--plugin`, `--script` | The colour of each kind; the icon beside the site name uses the first three |
+| `--skill`, `--agent`, `--plugin`, `--script` | The colour of each kind; the Agents Atlas icon beside the site name uses the first three |
 | `--font`, `--mono`, `--t-*`, `--w-*` | Type |
 
 The name beside the icon is the name of your marketplace or plugin; `--site-name` changes it.
