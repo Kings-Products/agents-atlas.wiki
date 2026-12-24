@@ -46,7 +46,7 @@ plugin with more than 60 nodes in a column or more than 250 lines is only listed
 | In the list | Meaning |
 |---|---|
 | "Called by 2", "Mentioned by 5" | It calls and mentions nothing itself |
-| "12 with no links" | Skills and agents of the plugin with no call, mention or script, from them or to them. The filter looks there too |
+| "12 with no links" | Skills and agents of the plugin with no call, mention or script, from them or to them. Five names or fewer start open. The filter looks there too |
 
 A plugin with no line at all has only its list. The Map of a plugin works the same way, counting what its own
 skills and agents call and mention.
