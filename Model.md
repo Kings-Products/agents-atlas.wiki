@@ -41,8 +41,8 @@ format may change between minor versions.
 
 ## In Python
 
-`read_repository` returns the same model as objects, with the names of these tables, and runs nothing
-from the repository.
+`read_repository` returns the same model as objects, with the names of these tables, except that `from` and
+`to` of a relation are `source` and `target`. It runs nothing from the repository.
 
 ```python
 from pathlib import Path
@@ -61,5 +61,5 @@ for plugin in model.plugins:
 | `config` | `--config` |
 | `plugin_paths` | `--plugin-path`, as a dictionary of names and paths |
 
-It raises `RepositoryError` when there is nothing to list or a folder cannot be used, and `ConfigError` for a wrong
-configuration.
+It raises `RepositoryError` when there is nothing to list or `plugin_paths` does not fit, and `ConfigError`
+for a wrong configuration, including a folder it names that cannot be used.

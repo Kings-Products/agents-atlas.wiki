@@ -56,7 +56,7 @@ agents-atlas build path/to/shop-kit -o site
 9 pages written to site
 ```
 
-The site has two groups, whatever the files say: `.claude`, with one command, one skill and one agent, and `shop-kit`, with one
+The site has two groups, as long as the agent has a `name` and a `description`: `.claude`, with one command, one skill and one agent, and `shop-kit`, with one
 skill.
 
 ## With a configuration
