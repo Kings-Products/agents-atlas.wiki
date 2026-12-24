@@ -1,6 +1,6 @@
 # Writing commands, skills and agents
 
-Nothing here is required. Each row fills one part of a [page](Pages).
+What to write in a command, skill or agent so that each part of its [page](Pages) is filled. Nothing is required.
 
 ```markdown title="skills/refund-order/SKILL.md"
 ---

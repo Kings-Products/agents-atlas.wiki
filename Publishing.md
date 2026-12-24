@@ -1,5 +1,7 @@
 # Publish on GitHub Pages
 
+A workflow builds the site and publishes it on GitHub Pages at every push to `main`.
+
 1. In the repository settings, under **Pages**, set the source to **GitHub Actions**.
 2. Add this workflow.
 

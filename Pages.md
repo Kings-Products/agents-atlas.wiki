@@ -1,5 +1,7 @@
 # Pages and Flow
 
+What each page of the site shows, and how the Flow drawings read.
+
 ## Pages
 
 | Page | Shows |

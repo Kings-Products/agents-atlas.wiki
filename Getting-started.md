@@ -1,5 +1,7 @@
 # Getting started
 
+Install Agents Atlas and build the site of a repository.
+
 ## Install
 
 | Requirement | Version |

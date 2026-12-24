@@ -1,5 +1,7 @@
 # What is read
 
+The files of a repository that become pages of the site, and the rules to read them.
+
 | Source | Becomes |
 |---|---|
 | `.claude-plugin/marketplace.json` | The plugins, in its order, and the install commands |
@@ -51,8 +53,8 @@ What cannot be used in a manifest is reported, and the build goes on.
 ## Front matter
 
 Files are read with YAML 1.2 rules, so `on`, `off`, `yes` and `no` are text. When strict YAML rejects
-a front matter, typically a `description` with an unquoted `: `, it is read one `key: value` per line
-and the file is reported.
+a front matter, typically a `description` with a colon and a space outside quotes, it is read one
+`key: value` per line and the file is reported.
 
 ## Trust model
 
