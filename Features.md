@@ -1,5 +1,7 @@
 # What is read
 
+The files of a repository that become pages of the site, and the rules to read them.
+
 | Source | Becomes |
 |---|---|
 | `.claude-plugin/marketplace.json` | The plugins, in its order, and the install commands |

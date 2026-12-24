@@ -1,6 +1,6 @@
 # Output folder
 
-A build never deletes or overwrites a file it did not write.
+The folders a build accepts, how it rebuilds one and the files it writes. A build never deletes or overwrites a file it did not write.
 
 ## Which folders are accepted
 

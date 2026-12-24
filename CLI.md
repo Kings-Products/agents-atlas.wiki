@@ -1,5 +1,7 @@
 # Command line
 
+The commands of `agents-atlas`, their options and exit codes.
+
 ```bash
 agents-atlas [--version] <command> <repo> [options]
 ```

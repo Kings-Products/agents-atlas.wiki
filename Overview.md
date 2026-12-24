@@ -4,6 +4,9 @@ Agents Atlas is a Python command line tool that reads the Claude Code extensions
 a static reference site of them: plugins, slash commands, skills and agents, in a plugin or in
 [folders outside plugins](Folders-outside-plugins).
 
+An AI can read this documentation as text: [llms.txt](https://kings-products.github.io/agents-atlas/llms.txt)
+lists the pages and [llms-full.txt](https://kings-products.github.io/agents-atlas/llms-full.txt) holds them all.
+
 ## What you get
 
 | You get | Details |
