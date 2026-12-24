@@ -1,6 +1,7 @@
 # Evals
 
-A case is a folder `evals/<name>/` of a plugin, with a `prompt.md` and its graders.
+A case is a folder `evals/<name>/` of a plugin, with a `prompt.md` and its graders. Evals are not read
+from [folders outside plugins](Folders-outside-plugins).
 
 ```markdown title="evals/refund-order-late/prompt.md"
 ---

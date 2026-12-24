@@ -36,7 +36,8 @@ One line: `yes` or `no`, then the reason.
 
 | To show | Write | For |
 |---|---|---|
-| The summary | A first sentence of `description` that says what it does, without asides | All |
+| The name | `name` in the front matter; without it, the folder or file. An [agent in a folder](Folders-outside-plugins#what-is-read-of-a-folder) needs it, and a command is named by its path | Skills, agents |
+| The summary | A first sentence of `description` that says what it does, without asides. A command with no `description` shows its first line of text | All |
 | "Ask for it like this" | What a person says, in double quotes, in `description`. A phrase with `...` is left out | Commands, skills |
 | Steps, and the agents each one calls | `## 1. Title` headings; `## 2b. Title` also works | Commands, skills |
 | "What it never does" | A `##` heading with "Never", "Avoid", "Limits" or "Fixed rules", not numbered, over a list | All |

@@ -24,4 +24,4 @@ A token set only in `:root` applies to both themes.
 | `--command`, `--skill`, `--agent`, `--plugin`, `--script` | The colour of each kind; the Agents Atlas icon beside the site name uses those of skill, agent and plugin |
 | `--font`, `--mono`, `--t-*`, `--w-*` | Type |
 
-The name beside the icon is the name of your marketplace or plugin; `--site-name` changes it.
+The name beside the icon is the [name of the site](CLI#build).

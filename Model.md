@@ -7,19 +7,19 @@ format may change between minor versions.
 |---|---|
 | `repository` | `owner/name`, or null |
 | `ref` | Commit SHA, or null |
-| `marketplace` | `name`, `owner`, `description`, `repository`, `install`; null for a single plugin |
-| `plugins` | [Plugins](#plugins), then the [skill folders](Configuration#skill-folders) |
+| `marketplace` | `name`, `owner`, `description`, `repository`, `install`; null without a marketplace |
+| `plugins` | [Plugins](#plugins), then the [groups of folders](Folders-outside-plugins) |
 | `relations` | [Relations](#relations) |
-| `problems` | `path`, `reason`, `plugin` (set for a plugin of another repository) |
+| `problems` | Files that could not be used: `path`, `reason`, `plugin` (set for a plugin of another repository) |
 
 ## Plugins
 
 | Key | Content |
 |---|---|
-| `name`, `namespace` | Name in the marketplace, and the prefix of its items; `namespace` is null for a skill folder |
-| `kind` | `folder` for a skill folder; a plugin has no such key |
+| `name`, `namespace` | Name in the marketplace, and the prefix of its items; `namespace` is null for a group of folders |
+| `kind` | `folder` for a group of folders; a plugin has no such key |
 | `version`, `description` | Text, or null |
-| `folder`, `repository`, `external`, `read`, `ref` | Where it is, and whether its files were read |
+| `folder`, `repository`, `external`, `read`, `ref` | Where it is, and whether its files were read. The `folder` of a group is the one that holds all its folders, empty for the root |
 | `install`, `updated` | Install command and date of last change, or null |
 | `slash_commands`, `skills`, `agents`, `evals` | Lists, below; `slash_commands` is left out when empty |
 
@@ -38,3 +38,28 @@ format may change between minor versions.
 | `kind` | `calls` or `mentions`, see [Calls and mentions](Calls) |
 | `file`, `line`, `excerpt` | Where it is written; `line` is 0 when it cannot be told, as for some inline commands |
 | `step` | `number` and `title` of the numbered step, or null |
+
+## In Python
+
+`read_repository` returns the same model as objects, with the names of these tables, except that `from` and
+`to` of a relation are `source` and `target`. It runs nothing from the repository.
+
+```python
+from pathlib import Path
+
+from agents_atlas import read_repository
+
+model = read_repository(Path("path/to/shop-plugins"))
+for plugin in model.plugins:
+    print(plugin.name, [skill.name for skill in plugin.skills])
+```
+
+| Argument | Same as |
+|---|---|
+| `root` | `<repo>` |
+| `repository` | `--repository` |
+| `config` | `--config` |
+| `plugin_paths` | `--plugin-path`, as a dictionary of names and paths |
+
+It raises `RepositoryError` when there is nothing to list or `plugin_paths` does not fit, and `ConfigError`
+for a wrong configuration, including a folder it names that cannot be used.
