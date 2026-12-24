@@ -36,9 +36,17 @@ permissions of its plugin, where an agent with no `tools` is listed as having ev
 |---|---|
 | Filter | Keeps what matches a name, a command or a file |
 | Drawing / List | The same lines as a drawing or as a list |
-| Show mentions | Adds the dashed lines, hidden at first |
+| Show mentions | Shows or hides the dashed lines. The page opens with them when calls are fewer than one in five of its calls and mentions |
 | Open all files | Lists the files of each skill in its node |
 | Plugin | Keeps one plugin |
 
 The filters stay in the address of the page, so it can be shared. Narrow windows show the list only. A
 plugin with more than 60 nodes in a column or more than 250 lines is only listed, and the page says so.
+
+| In the list | Meaning |
+|---|---|
+| "Called by 2", "Mentioned by 5" | It calls and mentions nothing itself |
+| "12 with no links" | Skills and agents of the plugin with no call, mention or script, from them or to them. The filter looks there too |
+
+A plugin with no line at all has only its list. The Map of a plugin works the same way, counting what its own
+skills and agents call and mention.
