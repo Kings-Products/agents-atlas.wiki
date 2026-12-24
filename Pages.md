@@ -20,6 +20,9 @@ have gets no legend, filter or Icons entry. The search of the sidebar (key `/`) 
 folders, commands, skills, agents, scripts and guides. Pages open dark; the button of the sidebar
 switches the theme and the browser remembers it.
 
+A list of more than 20 commands, skills or agents starts with 10 rows and a "Show all" button, on the page of the
+plugin and in the sidebar. On the page it also has a filter by name and description, which looks at every row.
+
 "Access" is what an item reaches outside the machine of the session, from the `tools` of the agents:
 `Browser`, `Email` or the name of another MCP server. A command or skill has the access of the agents it
 calls. `Files`, `Terminal`, `Web` and `Other` are not access: they show in the tools of an agent and in
@@ -51,5 +54,6 @@ plugin with more than 60 nodes in a column or more than 250 lines is only listed
 | "Called by 2", "Mentioned by 5" | It calls and mentions nothing itself |
 | "12 with no links" | Commands, skills and agents of the plugin with no call, mention or script, from them or to them. Five names or fewer start open. The filter looks there too |
 
-A plugin with no line at all has only its list. The Map of a plugin works the same way, counting what its own
+A plugin with no line at all has only its list. On its page, a list of more than 20 rows starts with 10 and a
+"Show all" button. The Map of a plugin works the same way, counting what its own
 commands, skills and agents call and mention.
