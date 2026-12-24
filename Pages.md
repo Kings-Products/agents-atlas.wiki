@@ -14,7 +14,8 @@
 | Flow | The drawing of every plugin and skill folder |
 | Icons | What each icon, colour and border means |
 
-A section with nothing to show is left out. The search of the sidebar (key `/`) covers plugins, skill
+A section with nothing to show is left out. A count of zero is never shown, and a kind the site does
+not have gets no legend, filter or Icons entry. The search of the sidebar (key `/`) covers plugins, skill
 folders, skills, agents, scripts and guides. Pages open dark; the button of the sidebar switches the theme and the browser
 remembers it.
 
