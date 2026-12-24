@@ -36,8 +36,8 @@ Another key, a value of the wrong type or a file that cannot be read is a usage 
 
 ## Command rules
 
-A rule links the commands of another repository that your skills run, such as `shop stock`. The site calls
-them scripts. Slash commands of a plugin are read without any rule.
+A rule links the commands of another repository that your skills run, such as `shop stock`. The site
+calls them scripts. Slash commands of a plugin are read without any rule.
 
 | Key | Content |
 |---|---|
@@ -46,10 +46,9 @@ them scripts. Slash commands of a plugin are read without any rule.
 | `folders` | Command name to its folder in that repository; without one the link is the repository |
 | `ignore` | Command names that are not listed |
 
-A command is the prefix and one lower case word, in inline code or a code block of a `SKILL.md` or a slash
-command file. Prose is
-not searched. Each command shows on the page of the skill or slash command, on Flow and in the search. The first rule to name a
-command wins.
+A command is the prefix and one lower case word, in inline code or a code block of a `SKILL.md` or a
+slash command file. Prose is not searched. Each command shows on the page of the skill or slash command,
+on Flow and in the search. The first rule to name a command wins.
 
 ## Guides
 

@@ -36,5 +36,5 @@ format may change between minor versions.
 |---|---|
 | `from`, `to` | `plugin`, `kind` (`command`, `skill` or `agent`), `name` |
 | `kind` | `calls` or `mentions`, see [Calls and mentions](Calls) |
-| `file`, `line`, `excerpt` | Where it is written |
+| `file`, `line`, `excerpt` | Where it is written; `line` is 0 when it cannot be told, as for some inline commands |
 | `step` | `number` and `title` of the numbered step, or null |

@@ -11,7 +11,7 @@ Only calls draw solid lines and count in "Called by", access and the steps.
 | `` `refund-checker` `` or `` `/refund-checker` `` | Yes |
 | `orders:refund-checker`, `/refund-checker` | Yes |
 | refund-checker in prose | Yes: it has a hyphen |
-| courier in prose | No: a single word needs "skill", "agent" or "command" after it |
+| courier in prose | No: a single word needs "skill" or "agent" after it, or "command" for a command |
 | Inside another word or a path, such as `refund-checker.md` | No |
 | An item of another plugin without `plugin:` | No |
 
@@ -21,8 +21,8 @@ When a command has the name of a skill or agent of its plugin, `/name`, `/plugin
 ## A mention is a call when
 
 The description of the **target** names its caller: "Called by the refund-order skill", "used by
-refund-order and track-order", or, for an agent, "for the refund-order skill". A command is named the same way: "Called by the refund
-command".
+refund-order and track-order", or, for an agent, "for the refund-order skill". A command is named the
+same way: "Called by the refund command".
 
 Or the target is an **agent** and a sentence outside code blocks hands work to it:
 
@@ -44,8 +44,8 @@ Or the target is an **agent** and a sentence outside code blocks hands work to i
 | Say "run refund-checker" to start. | Mention: quoted text |
 
 The hand-over words are call, run, spawn, launch, start, invoke, dispatch, delegate to and hand (off)
-to. A verb in the body never makes a **skill** or a **command** the target of a call: they name each other to
-route, to compare and to say what to run next.
+to. A verb in the body never makes a **skill** or a **command** the target of a call: they name each
+other to route, to compare and to say what to run next.
 
 Giving the **agent** as a `subagent_type` is a call too, anywhere in the body, code blocks included:
 
@@ -62,5 +62,5 @@ The name is bare in its own plugin and `plugin:name` from another, in the same l
 ## Not recognised
 
 Passive voice, a negation after the name, a heading such as `## Never` over a list, single-quoted text
-and subjects other than the user, a skill or a command. When a line is read wrong, reword it, or declare the caller
-in the description of the target.
+and subjects other than the user, a skill or a command. When a line is read wrong, reword it, or declare
+the caller in the description of the target.

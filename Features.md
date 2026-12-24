@@ -11,10 +11,10 @@
 | `agents-atlas.yml` | The [configuration](Configuration) |
 | `git` | Repository name, commit and dates of last change, only when the folder is the root of its git repository |
 
-The `commands`, `skills` and `agents` keys of a marketplace entry or of `plugin.json` are followed. Listed
-`commands` (a path, a list, or an object of names with `source` or `content`) replace the `commands/`
-folder. A `SKILL.md`
-at the root of a plugin without a `skills` key or a `skills/` folder is its one skill.
+The `commands`, `skills` and `agents` keys of a marketplace entry or of `plugin.json` are followed.
+Listed `commands` (a path, a list, or an object of names with `source` or `content`) replace the
+`commands/` folder. A `SKILL.md` at the root of a plugin without a `skills` key or a `skills/` folder is
+its one skill.
 
 ## What is not read
 

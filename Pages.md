@@ -15,15 +15,15 @@
 | Flow | The drawing of every plugin and skill folder |
 | Icons | What each icon, colour and border means |
 
-A section with nothing to show is left out. A count of zero is never shown, and a kind the site does
-not have gets no legend, filter or Icons entry. The search of the sidebar (key `/`) covers plugins, skill
-folders, commands, skills, agents, scripts and guides. Pages open dark; the button of the sidebar switches the theme and the browser
-remembers it.
+A section with nothing to show is left out. A count of zero is never shown, and a kind the site does not
+have gets no legend, filter or Icons entry. The search of the sidebar (key `/`) covers plugins, skill
+folders, commands, skills, agents, scripts and guides. Pages open dark; the button of the sidebar
+switches the theme and the browser remembers it.
 
 "Access" is what an item reaches outside the machine of the session, from the `tools` of the agents:
-`Browser`, `Email` or the name of another MCP server. A command or skill has the access of the agents it calls.
-`Files`, `Terminal`, `Web` and `Other` are not access: they show in the tools of an agent and in the
-permissions of its plugin, where an agent with no `tools` is listed as having every tool.
+`Browser`, `Email` or the name of another MCP server. A command or skill has the access of the agents it
+calls. `Files`, `Terminal`, `Web` and `Other` are not access: they show in the tools of an agent and in
+the permissions of its plugin, where an agent with no `tools` is listed as having every tool.
 
 ## Flow
 
@@ -37,7 +37,7 @@ permissions of its plugin, where an agent with no `tools` is listed as having ev
 
 | Control | Does |
 |---|---|
-| Filter | Keeps what matches a name, a command or a file |
+| Filter | Keeps what matches a name, a script or a file |
 | Drawing / List | The same lines as a drawing or as a list |
 | Show mentions | Shows or hides the dashed lines. The page opens with them when calls are fewer than one in five of its calls and mentions |
 | Open all files | Lists the files of each command or skill in its node |
