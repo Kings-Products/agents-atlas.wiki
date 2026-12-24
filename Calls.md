@@ -42,6 +42,18 @@ The hand-over words are call, run, spawn, launch, start, invoke, dispatch, deleg
 to. A verb in the body never makes a **skill** the target of a call: skills name each other to route and
 compare.
 
+Giving the **agent** as a `subagent_type` is a call too, anywhere in the body, code blocks included:
+
+| Written | Result |
+|---|---|
+| `subagent_type: "orders:refund-checker"` | Call |
+| `subagent_type="refund-checker"` or `"subagent_type": "refund-checker"` | Call |
+| A table row with `subagent_type` and `refund-checker` | Call |
+| Never use `subagent_type: refund-checker`. | No call: negated. In a code block it still counts |
+| `subagent_type: general-purpose`, or an unknown name | Nothing |
+
+The name is bare in its own plugin and `plugin:name` from another, in the same letter case.
+
 ## Not recognised
 
 Passive voice, a negation after the name, a heading such as `## Never` over a list, single-quoted text
