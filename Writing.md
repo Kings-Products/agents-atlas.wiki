@@ -44,7 +44,7 @@ One line: `yes` or `no`, then the reason.
 | "What it returns" | A `##` heading with "Output", "Report", "Return" or "Returns" | Agents |
 | The model | `model` in the front matter; without it, the model of the session | Agents |
 | Tools and [access](Pages#pages) | `tools` in the front matter; without it, every tool | Agents |
-| "Called by" | [A sentence that hands work over, or the caller in the description](Calls) | Both |
+| "Called by" | [A sentence that hands work over, a `subagent_type`, or the caller in the description](Calls) | Both |
 | "Files" | Files in the folder of the skill | Skills |
 | Links between pages | A name in backticks, or a relative link to the file | Both |
 
