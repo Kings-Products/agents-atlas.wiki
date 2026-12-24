@@ -16,6 +16,9 @@ guides:
   path: wiki
   home: 4
 
+skills:
+  - path: design-templates
+
 icon: docs/icon.svg
 ```
 
@@ -27,6 +30,7 @@ icon: docs/icon.svg
 | `exclude` | Paths from the root left out; `*` also matches `/`, and a folder takes what is inside it |
 | `guides` | [Guides](#guides) |
 | `icon` | [Icon](#icon) |
+| `skills` | [Skill folders](#skill-folders) |
 
 Another key, a value of the wrong type or a file that cannot be read is a usage error (exit code 2).
 
@@ -53,6 +57,39 @@ Hand-written pages that become part of the site, see [Guides](Guides).
 |---|---|
 | `path` | Folder of Markdown, relative to the configuration file (required). In the repository's `agents-atlas.yml`, a folder inside the repository |
 | `home` | Guides shown on Home: `true`, `false` or a number from 1. Default: `4` |
+
+## Skill folders
+
+Skills that are in no plugin, such as a folder of templates. Each folder is shown where a plugin is shown: Home,
+the sidebar, a page of its own, the Flow filter and the search. It cannot be installed, so it has no install
+command, version or manifest. A repository with skill folders needs no marketplace nor plugin.
+
+```yaml
+skills:
+  - path: design-templates
+    name: Design templates
+    description: Templates that render a finished artifact.
+```
+
+| Key | Content |
+|---|---|
+| `path` | Folder of the repository, relative to its root, also with `--config` (required). Its direct subfolders with a `SKILL.md` are the skills; `.` is the root |
+| `name` | Name of the group. Default: the folder's name |
+| `description` | Shown on Home, on the page of the folder and in the search |
+
+Skills of one folder refer to each other by bare name, as the skills of a plugin do. A skill of another folder or
+of a plugin cannot name them.
+
+| Case | Result |
+|---|---|
+| The path is missing, is not a folder, leaves the repository or goes through a link | Usage error (exit code 2) |
+| A path listed twice | Usage error (exit code 2): keep one of the entries |
+| A name already used by a plugin or another folder | Usage error (exit code 2): set another `name` |
+| A skill that a plugin or an earlier folder already has | Not repeated, and reported as a problem |
+| A folder with no skill left to list | Left out, and reported as a problem |
+| A path that `exclude` matches | Left out |
+| A `SKILL.md` that cannot be read | Reported as a problem; the other skills are read |
+| No plugin, and no folder with a skill to list | Usage error (exit code 2) |
 
 ## Icon
 

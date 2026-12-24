@@ -9,7 +9,7 @@ agents-atlas [--version] <command> <repo> [options]
 | [`build`](#build) | Writes the reference site |
 | [`inspect`](#inspect) | Prints the repository as a [JSON model](Model) |
 
-`<repo>` is the folder of the marketplace or plugin. `agents-atlas <command> --help` shows the built-in
+`<repo>` is the folder of the marketplace or plugin, or one with [skill folders](Configuration#skill-folders). `agents-atlas <command> --help` shows the built-in
 help.
 
 ## build
@@ -50,4 +50,4 @@ agents-atlas inspect path/to/shop-plugins -o model.json
 |---|---|
 | 0 | Success, also when some files were skipped |
 | 1 | The output could not be written |
-| 2 | Usage error: not a folder, not a marketplace nor a plugin, invalid configuration or option, missing guides folder, unusable output folder or style |
+| 2 | Usage error: not a folder, not a marketplace nor a plugin with no [skill folder](Configuration#skill-folders) configured, no plugin and no skill to list in the skill folders, invalid configuration or option, missing guides folder, unusable output folder or style |
