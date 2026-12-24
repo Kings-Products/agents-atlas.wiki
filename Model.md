@@ -10,7 +10,7 @@ format may change between minor versions.
 | `marketplace` | `name`, `owner`, `description`, `repository`, `install`; null without a marketplace |
 | `plugins` | [Plugins](#plugins), then the [groups of folders](Folders-outside-plugins) |
 | `relations` | [Relations](#relations) |
-| `problems` | `path`, `reason`, `plugin` (set for a plugin of another repository) |
+| `problems` | Files that could not be used: `path`, `reason`, `plugin` (set for a plugin of another repository) |
 
 ## Plugins
 
@@ -38,3 +38,28 @@ format may change between minor versions.
 | `kind` | `calls` or `mentions`, see [Calls and mentions](Calls) |
 | `file`, `line`, `excerpt` | Where it is written; `line` is 0 when it cannot be told, as for some inline commands |
 | `step` | `number` and `title` of the numbered step, or null |
+
+## In Python
+
+`read_repository` returns the same model as objects, with the names of these tables, and runs nothing
+from the repository.
+
+```python
+from pathlib import Path
+
+from agents_atlas import read_repository
+
+model = read_repository(Path("path/to/shop-plugins"))
+for plugin in model.plugins:
+    print(plugin.name, [skill.name for skill in plugin.skills])
+```
+
+| Argument | Same as |
+|---|---|
+| `root` | `<repo>` |
+| `repository` | `--repository` |
+| `config` | `--config` |
+| `plugin_paths` | `--plugin-path`, as a dictionary of names and paths |
+
+It raises `RepositoryError` when there is nothing to list or a folder cannot be used, and `ConfigError` for a wrong
+configuration.

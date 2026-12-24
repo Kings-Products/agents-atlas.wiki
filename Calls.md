@@ -10,7 +10,7 @@ Only calls draw solid lines and count in "Called by", access and the steps.
 |---|---|
 | `` `refund-checker` `` or `` `/refund-checker` `` | Yes |
 | `orders:refund-checker`, `/refund-checker` | Yes |
-| refund-checker in prose | Yes: it has a hyphen |
+| refund-checker or orders:track in prose | Yes: it has a hyphen or a colon |
 | courier in prose | No: a single word needs "skill" or "agent" after it, or "command" for a command |
 | Inside another word or a path, such as `refund-checker.md` | No |
 | An item of another plugin without `plugin:` | No |

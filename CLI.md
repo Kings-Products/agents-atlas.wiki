@@ -37,6 +37,8 @@ Files that could not be used, and guides left out, are listed on stderr, then th
 agents-atlas inspect path/to/shop-plugins -o model.json
 ```
 
+Files that could not be used are in `problems`, in the JSON; nothing is written on stderr about them.
+
 | Option | Meaning |
 |---|---|
 | `-o`, `--output` | Write the JSON to a file instead of stdout |

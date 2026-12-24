@@ -22,19 +22,21 @@ a command of one name are both listed, and reported.
 
 ## What is not read
 
-| Not read | Reported on stderr |
+`build` reports on stderr, and `inspect` in the [`problems`](Model) of the JSON.
+
+| Not read | Reported |
 |---|---|
 | Hooks | No |
 | MCP server files, output styles, themes | No |
 | Evals with only `case.yaml`, grouped in subfolders, or in another folder than `evals/` | Yes |
-| Hidden files and folders, `__pycache__`, `node_modules`, compiled Python | No |
+| Hidden files and folders, except the [folders outside plugins](Folders-outside-plugins), `__pycache__`, `node_modules`, compiled Python | No |
 | Symbolic links | Yes |
 | Files that are not UTF-8 or larger than 2,000,000 bytes | Yes |
 | Plugins of other repositories, without [`--plugin-path`](External-plugins) | No: listed with no commands, skills or agents |
 
 ## Manifests
 
-What cannot be used in a manifest is reported on stderr, and the build goes on.
+What cannot be used in a manifest is reported, and the build goes on.
 
 | Case | Result |
 |---|---|

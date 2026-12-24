@@ -33,9 +33,20 @@ The site is rendered in a temporary folder first, so a page that fails to render
 | File | Path |
 |---|---|
 | Home, Flow, Icons | `index.html`, `flow.html`, `icons.html` |
-| One per plugin, folder, command, skill and agent | `plugins/<name>.html`, `folders/<name>.html`, `commands/<name>.html`, `skills/<name>.html`, `agents/<name>.html`. Characters a file name may not take become `-`, as in `commands/orders-track.html` |
+| One per plugin, folder, command, skill and agent | `plugins/<name>.html`, `folders/<name>.html`, `commands/<name>.html`, `skills/<name>.html`, `agents/<name>.html`. See [File names](#file-names) |
 | With guides | `guides/index.html`, `guides/<page>.html`, their images in `guides/files/`, `assets/guides.css` |
 | Two commands, two skills or two agents with one name | `<folder>/<plugin or group>.<name>.html`, as in `skills/shop.refund.html` |
 | Styles, scripts, fonts, licences, search data, icon | `assets/` |
 
 An empty `.nojekyll` is written too.
+
+## File names
+
+| Name | File |
+|---|---|
+| Has a character other than letters, digits, `_`, `.` and `-` | It becomes `-`: `orders:track` is `commands/orders-track.html` |
+| Starts or ends with `.` or `-` | They are dropped: `.claude` is `folders/claude.html` |
+| Longer than 80 bytes | Cut |
+| Reserved by a file system, such as `con` | `_` goes in front |
+| Differs from another only in letter case | Counts as the same name |
+| Still taken by another page | A number is added, as in `shop-2.html` |

@@ -56,7 +56,7 @@ agents-atlas build path/to/shop-kit -o site
 9 pages written to site
 ```
 
-The site has two groups: `.claude`, with one command, one skill and one agent, and `shop-kit`, with one
+The site has two groups, whatever the files say: `.claude`, with one command, one skill and one agent, and `shop-kit`, with one
 skill.
 
 ## With a configuration
@@ -116,7 +116,7 @@ agents-atlas build path/to/shop-team -o site
 | `commands/orders-track.html` | How to call it: `/orders:track` |
 | `skills/refund-order.html` | The `refund-checker` agent it calls in step 1 |
 | `agents/refund-checker.html` | Called by `refund-order`. The subfolder `payments` is not part of its name |
-| Flow | A solid line from `refund-order` to `refund-checker`, and dashed lines for the three [mentions](Calls) with "Show mentions" |
+| Flow | A solid line from `refund-order` to `refund-checker`, and with "Show mentions" a dashed one to `orders:track`, a [mention](Calls) |
 
 The site is named after the repository folder.
 
