@@ -9,7 +9,7 @@
 - [[What is read|Features]]
 - [[Pages and Flow|Pages]]
 - [[Calls and mentions|Calls]]
-- [[Writing skills and agents|Writing]]
+- [[Writing commands, skills and agents|Writing]]
 - [[Evals]]
 - [[Guides]]
 - [[Plugins in other repositories|External-plugins]]

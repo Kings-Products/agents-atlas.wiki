@@ -27,7 +27,7 @@ result is shown.
 
 | The case | Appears on |
 |---|---|
-| Has a tag equal to the name of a skill or agent | That page; a skill wins over an agent |
+| Has a tag equal to the name of a command, skill or agent | That page; a skill wins over an agent, and both over a command |
 | Has no such tag and its folder is `<item>` or `<item>-...` | That page; the longest name wins |
 | Matches neither | The plugin page |
 

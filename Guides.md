@@ -58,7 +58,7 @@ folders inside the folder are not read.
 | The introduction: the first paragraph before any other heading | The description on the cards and in the search. No introduction, no description |
 | HTML comments and YAML front matter | Left out |
 | A link to another guide, `[x](Page)`, `[x](Page.md#section)` or `[[Page]]` | That guide, at that heading |
-| A link to a page that is not a guide, named like one plugin, skill or agent | Its page |
+| A link to a page that is not a guide, named like one plugin, command, skill or agent | Its page |
 | A link to a file of the repository, when the folder is part of it | The page of the item, or the file on GitHub |
 | Any other relative link | Plain text |
 | A relative image inside the folder | Copied: PNG, JPEG, GIF, WebP or AVIF, up to 10 MB |

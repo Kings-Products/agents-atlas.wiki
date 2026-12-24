@@ -1,7 +1,7 @@
 # Plugins in other repositories
 
 A marketplace entry whose `source` is an object points at another repository. Nothing is downloaded: the
-plugin is listed with no skills or agents until you give a local copy.
+plugin is listed with no commands, skills or agents until you give a local copy.
 
 ```json title=".claude-plugin/marketplace.json"
 { "name": "reviews", "source": { "source": "github", "repo": "example/shop-reviews" } }
