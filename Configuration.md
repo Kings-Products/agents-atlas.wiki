@@ -38,7 +38,7 @@ Another key, a value of the wrong type or a file that cannot be read is a usage 
 
 ## Command rules
 
-A rule links the commands of another repository that your skills run, such as `shop stock`. The site
+A rule links the commands of another repository that your skills and slash commands run, such as `shop stock`. The site
 calls them scripts. Slash commands of a plugin are read without any rule.
 
 | Key | Content |
@@ -63,22 +63,15 @@ Hand-written pages that become part of the site, see [Guides](Guides).
 
 ## Folders outside plugins
 
-Skills, agents and slash commands that are in no plugin, such as a `.claude` folder or a folder of
-templates. `skills`, `agents` and `slash_commands` each list folders, and the entries that have one name make
-a group. A group is shown where a plugin is shown: Home, the sidebar, a page of its own, the Flow filter and
-the search. It cannot be installed, so it has no install command, version or manifest. A repository with
-folders needs no marketplace nor plugin. `commands` is another key, for the [scripts](#command-rules).
+The keys `skills`, `agents` and `slash_commands` each list folders that are in no plugin, see
+[Folders outside plugins](Folders-outside-plugins). Each entry has these keys. `commands` is another key,
+for the [scripts](#command-rules).
 
-```yaml
+```yaml title="agents-atlas.yml"
 skills:
   - path: .claude/skills
     name: Shop
-agents:
-  - path: .claude/agents
-    name: Shop
-slash_commands:
-  - path: .claude/commands
-    name: Shop
+    description: How the shop team handles orders.
 ```
 
 | Key | Content |
@@ -86,42 +79,6 @@ slash_commands:
 | `path` | Folder of the repository, relative to its root, also with `--config` (required); `.` is the root |
 | `name` | Name of the group. Default: the folder's name |
 | `description` | Shown on Home, on the page of the group and in the search |
-
-| List | What is read of a folder |
-|---|---|
-| `skills` | Its direct subfolders with a `SKILL.md` |
-| `agents` | The `.md` files at any depth, `README.md` left out. The `name` of the front matter is the agent's name, whatever the subfolder; a file without one is not an agent |
-| `slash_commands` | As the `commands/` folder of a plugin: the file names the command, and a subfolder adds a `:` segment |
-
-The items of one group refer to each other by bare name, as those of a plugin do. An item of another group or
-of a plugin cannot name them. A skill wins over a command of its name, as in Claude Code: the command is not
-listed.
-
-### Without a configuration
-
-A repository with no marketplace, no `plugin.json` and none of the three keys is read from the usual folders,
-those that exist:
-
-| Group | Folders |
-|---|---|
-| `.claude` | `.claude/skills`, `.claude/agents`, `.claude/commands` |
-| The name of the repository folder | `skills`, `agents`, `commands` |
-
-A repository with a marketplace or a `plugin.json` never looks for them.
-
-### Cases
-
-| Case | Result |
-|---|---|
-| The path is missing, is not a folder, leaves the repository or goes through a link | Usage error (exit code 2) |
-| A path listed twice in one key | Usage error (exit code 2): keep one of the entries |
-| A name already used by a plugin, or twice in one key | Usage error (exit code 2): set another `name` |
-| Two different descriptions for one group | Usage error (exit code 2): keep one |
-| A skill, agent or command that a plugin or an earlier group already has | Not repeated, and reported as a problem |
-| A group with nothing left to list | Left out, and reported as a problem |
-| A path that `exclude` matches | Left out |
-| A file that cannot be read | Reported as a problem; the others are read |
-| No plugin, and no group with something to list | Usage error (exit code 2) |
 
 ## Icon
 

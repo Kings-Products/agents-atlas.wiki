@@ -33,9 +33,9 @@ The site is rendered in a temporary folder first, so a page that fails to render
 | File | Path |
 |---|---|
 | Home, Flow, Icons | `index.html`, `flow.html`, `icons.html` |
-| One per plugin, command, skill and agent | `plugins/<name>.html`, `commands/<name>.html`, `skills/<name>.html`, `agents/<name>.html` |
+| One per plugin, folder, command, skill and agent | `plugins/<name>.html`, `folders/<name>.html`, `commands/<name>.html`, `skills/<name>.html`, `agents/<name>.html`. Characters a file name may not take become `-`, as in `commands/orders-track.html` |
 | With guides | `guides/index.html`, `guides/<page>.html`, their images in `guides/files/`, `assets/guides.css` |
-| Two commands, two skills or two agents with one name | `<folder>/<plugin>.<name>.html`, as in `skills/shop.refund.html` |
+| Two commands, two skills or two agents with one name | `<folder>/<plugin or group>.<name>.html`, as in `skills/shop.refund.html` |
 | Styles, scripts, fonts, licences, search data, icon | `assets/` |
 
 An empty `.nojekyll` is written too.

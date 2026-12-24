@@ -9,7 +9,7 @@ agents-atlas [--version] <command> <repo> [options]
 | [`build`](#build) | Writes the reference site |
 | [`inspect`](#inspect) | Prints the repository as a [JSON model](Model) |
 
-`<repo>` is the folder of the marketplace or plugin, or one with [folders outside plugins](Configuration#folders-outside-plugins). `agents-atlas <command> --help` shows the built-in
+`<repo>` is the folder of the marketplace or plugin, or one with [folders outside plugins](Folders-outside-plugins). `agents-atlas <command> --help` shows the built-in
 help.
 
 ## build
@@ -25,7 +25,7 @@ agents-atlas build path/to/shop-plugins -o site
 | `--repository` | As in [`inspect`](#inspect) |
 | `--config` | As in [`inspect`](#inspect) |
 | `--style` | `default`, or a CSS file loaded after the built-in one, see [Styles](Styles) |
-| `--site-name` | Title of the site. Default: the name of the marketplace or plugin |
+| `--site-name` | Title of the site. Default: the name of the marketplace, else of the only plugin, else of the repository folder |
 | `--base-url` | Makes every link and asset absolute under this prefix: `http(s)://...` or a path from `/`. Not needed to serve under a sub-path |
 | `--guides` | Folder of [guides](Guides); wins over `guides.path` of the configuration file |
 
@@ -50,4 +50,4 @@ agents-atlas inspect path/to/shop-plugins -o model.json
 |---|---|
 | 0 | Success, also when some files were skipped |
 | 1 | The output could not be written |
-| 2 | Usage error: not a folder, not a marketplace nor a plugin with no [folder of items](Configuration#folders-outside-plugins), no plugin and nothing to list in the folders, invalid configuration or option, missing guides folder, unusable output folder or style |
+| 2 | Usage error: not a folder, no marketplace, plugin or [folder to read](Folders-outside-plugins), no plugin and nothing to list in the folders, invalid configuration or option, missing guides folder, unusable output folder or style |

@@ -7,6 +7,7 @@
 **Features**
 
 - [[What is read|Features]]
+- [[Folders outside plugins|Folders-outside-plugins]]
 - [[Pages and Flow|Pages]]
 - [[Calls and mentions|Calls]]
 - [[Writing commands, skills and agents|Writing]]

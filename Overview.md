@@ -1,15 +1,16 @@
 # ![Agents Atlas](https://raw.githubusercontent.com/Kings-Products/agents-atlas/main/docs/logo.svg)
 
-Agents Atlas is a Python command line tool that reads a repository of Claude Code plugins and builds a
-static reference site of its plugins, slash commands, skills and agents.
+Agents Atlas is a Python command line tool that reads the Claude Code extensions of a repository and builds
+a static reference site of them: plugins, slash commands, skills and agents, in a plugin or in
+[folders outside plugins](Folders-outside-plugins).
 
 ## What you get
 
 | You get | Details |
 |---|---|
-| A page per plugin, command, skill and agent | What it does, what to say to use it, what it touches, who uses it, see [Pages and Flow](Pages) |
+| A page per plugin, folder, command, skill and agent | What it does, what to say to use it, what it touches, who uses it, see [Pages and Flow](Pages) |
 | A drawing of who calls whom | Commands, skills, agents and scripts, with [calls told apart from mentions](Calls) |
-| Search and filters | By name, description, quoted phrase, plugin and what an item can reach |
+| Search and filters | By name, description and quoted phrase, and by type and what an item can reach |
 | The evals in words | [What each case checks](Evals) |
 | A plain static site | HTML, CSS and scripts with relative links, no network requests, light and dark |
 

@@ -14,6 +14,7 @@ Only calls draw solid lines and count in "Called by", access and the steps.
 | courier in prose | No: a single word needs "skill" or "agent" after it, or "command" for a command |
 | Inside another word or a path, such as `refund-checker.md` | No |
 | An item of another plugin without `plugin:` | No |
+| An item of a [folder](Folders-outside-plugins) from outside its group | No |
 
 When a command has the name of a skill or agent of its plugin, `/name`, `/plugin:name` and
 "`name` command" mean the command, and every other form means the skill or agent.
@@ -22,7 +23,8 @@ When a command has the name of a skill or agent of its plugin, `/name`, `/plugin
 
 The description of the **target** names its caller: "Called by the refund-order skill", "used by
 refund-order and track-order", or, for an agent, "for the refund-order skill". A command is named the
-same way: "Called by the refund command".
+same way: "Called by the refund command". "Called by every ... skill" makes a call of every skill that
+mentions the target, and "every ... command" of every command.
 
 Or the target is an **agent** and a sentence outside code blocks hands work to it:
 
@@ -44,7 +46,8 @@ Or the target is an **agent** and a sentence outside code blocks hands work to i
 | Say "run refund-checker" to start. | Mention: quoted text |
 
 The hand-over words are call, run, spawn, launch, start, invoke, dispatch, delegate to and hand (off)
-to. A verb in the body never makes a **skill** or a **command** the target of a call: they name each
+to. "with", "through", "via" or "using" also hand over before "a", "an" or "one" and the name in
+backticks, or before "the" when "agent" follows the name. A verb in the body never makes a **skill** or a **command** the target of a call: they name each
 other to route, to compare and to say what to run next.
 
 Giving the **agent** as a `subagent_type` is a call too, anywhere in the body, code blocks included:
@@ -57,7 +60,10 @@ Giving the **agent** as a `subagent_type` is a call too, anywhere in the body, c
 | Never use `subagent_type: refund-checker`. | No call: negated. In a code block it still counts |
 | `subagent_type: general-purpose`, or an unknown name | Nothing |
 
-The name is bare in its own plugin and `plugin:name` from another, in the same letter case.
+The name is bare in its own plugin or group and `plugin:name` from elsewhere, in the same letter case.
+
+A line on a page shows one place of the relation: a hand-over before other lines, and one inside a
+numbered step before others.
 
 ## Not recognised
 

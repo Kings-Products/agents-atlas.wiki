@@ -7,8 +7,8 @@ format may change between minor versions.
 |---|---|
 | `repository` | `owner/name`, or null |
 | `ref` | Commit SHA, or null |
-| `marketplace` | `name`, `owner`, `description`, `repository`, `install`; null for a single plugin |
-| `plugins` | [Plugins](#plugins), then the [groups of folders](Configuration#folders-outside-plugins) |
+| `marketplace` | `name`, `owner`, `description`, `repository`, `install`; null without a marketplace |
+| `plugins` | [Plugins](#plugins), then the [groups of folders](Folders-outside-plugins) |
 | `relations` | [Relations](#relations) |
 | `problems` | `path`, `reason`, `plugin` (set for a plugin of another repository) |
 
@@ -19,7 +19,7 @@ format may change between minor versions.
 | `name`, `namespace` | Name in the marketplace, and the prefix of its items; `namespace` is null for a group of folders |
 | `kind` | `folder` for a group of folders; a plugin has no such key |
 | `version`, `description` | Text, or null |
-| `folder`, `repository`, `external`, `read`, `ref` | Where it is, and whether its files were read |
+| `folder`, `repository`, `external`, `read`, `ref` | Where it is, and whether its files were read. The `folder` of a group is the one that holds all its folders, empty for the root |
 | `install`, `updated` | Install command and date of last change, or null |
 | `slash_commands`, `skills`, `agents`, `evals` | Lists, below; `slash_commands` is left out when empty |
 
