@@ -4,17 +4,18 @@
 
 | Page | Shows |
 |---|---|
-| Home | Totals, the command that adds the marketplace, and every plugin with its skills and agents. With guides, a block of them above the search. Search, filters by type and access, list or cards |
+| Home | Totals, the command that adds the marketplace, and every plugin and [skill folder](Configuration#skill-folders) with its skills and agents. With guides, a block of them above the search. Search, filters by type and access, list or cards |
 | Guides | With [guides](Guides): every one as a card, under its section |
 | Guide | The page, its index and the previous and next guide. The sidebar lists the guides instead of the plugins |
 | Plugin | Install commands, Map of who calls whom, skills, agents, permissions, evals that belong to no item |
+| Skill folder | Map of who calls whom and the skills. No install command |
 | Skill | What to say to use it, Flow, steps, what it touches, scripts, limits, files, evals, who uses it, the file itself |
 | Agent | Who calls it, what to check if you change it, what it receives and returns, tools, limits, evals, the file itself |
-| Flow | The drawing of every plugin |
+| Flow | The drawing of every plugin and skill folder |
 | Icons | What each icon, colour and border means |
 
-A section with nothing to show is left out. The search of the sidebar (key `/`) covers plugins, skills,
-agents, scripts and guides. Pages open dark; the button of the sidebar switches the theme and the browser
+A section with nothing to show is left out. The search of the sidebar (key `/`) covers plugins, skill
+folders, skills, agents, scripts and guides. Pages open dark; the button of the sidebar switches the theme and the browser
 remembers it.
 
 "Access" is what an item reaches outside the machine of the session, from the `tools` of the agents:
@@ -38,7 +39,7 @@ permissions of its plugin, where an agent with no `tools` is listed as having ev
 | Drawing / List | The same lines as a drawing or as a list |
 | Show mentions | Shows or hides the dashed lines. The page opens with them when calls are fewer than one in five of its calls and mentions |
 | Open all files | Lists the files of each skill in its node |
-| Plugin | Keeps one plugin |
+| Plugin or skill folder | Keeps one of them |
 
 The filters stay in the address of the page, so it can be shared. Narrow windows show the list only. A
 plugin with more than 60 nodes in a column or more than 250 lines is only listed, and the page says so.
