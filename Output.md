@@ -10,7 +10,7 @@ A build never deletes or overwrites a file it did not write.
 | Holds an earlier build | Accepted and updated |
 | Holds other files and no `.agents-atlas.json` | Refused |
 | The repository folder, a copy given with `--plugin-path`, or one of their parents | Refused |
-| Holds a file the build reads (skill, agent, eval, guide, configuration, style) | Refused |
+| Holds a file the build reads (command, skill, agent, eval, guide, configuration, style) | Refused |
 | Inside the repository, holding none of those (such as `docs/site`) | Accepted |
 
 A refusal exits with code 2 and changes nothing.
@@ -33,9 +33,9 @@ The site is rendered in a temporary folder first, so a page that fails to render
 | File | Path |
 |---|---|
 | Home, Flow, Icons | `index.html`, `flow.html`, `icons.html` |
-| One per plugin, skill and agent | `plugins/<name>.html`, `skills/<name>.html`, `agents/<name>.html` |
+| One per plugin, command, skill and agent | `plugins/<name>.html`, `commands/<name>.html`, `skills/<name>.html`, `agents/<name>.html` |
 | With guides | `guides/index.html`, `guides/<page>.html`, their images in `guides/files/`, `assets/guides.css` |
-| Two skills or two agents with one name | `skills/<plugin>.<name>.html` |
+| Two commands, two skills or two agents with one name | `<folder>/<plugin>.<name>.html`, as in `skills/shop.refund.html` |
 | Styles, scripts, fonts, licences, search data, icon | `assets/` |
 
 An empty `.nojekyll` is written too.

@@ -21,11 +21,12 @@ format may change between minor versions.
 | `version`, `description` | Text, or null |
 | `folder`, `repository`, `external`, `read`, `ref` | Where it is, and whether its files were read |
 | `install`, `updated` | Install command and date of last change, or null |
-| `skills`, `agents`, `evals` | Lists, below |
+| `slash_commands`, `skills`, `agents`, `evals` | Lists, below; `slash_commands` is left out when empty |
 
 | Item | Keys |
 |---|---|
 | Skill | `name`, `description`, `summary`, `phrases`, `steps` (`number`, `title`, `line`), `limits`, `files`, `source`, `updated`, `body`, `evals`, `commands` (`command`, `repository`, `folder`, `url`, `line`, `excerpt`) |
+| Slash command | The keys of a skill, and `argument_hint`, `allowed_tools`, `model` |
 | Agent | `name`, `description`, `summary`, `model`, `tools` (`service`, `tools`; null means every tool), `inputs`, `outputs`, `limits`, `source`, `updated`, `body`, `evals` |
 | Eval | `name`, `description`, `tags`, `prompt`, `graders` (`name`, `type`, `settings`, `text`), `path`, `owner`, `updated` |
 
@@ -33,7 +34,7 @@ format may change between minor versions.
 
 | Key | Content |
 |---|---|
-| `from`, `to` | `plugin`, `kind` (`skill` or `agent`), `name` |
+| `from`, `to` | `plugin`, `kind` (`command`, `skill` or `agent`), `name` |
 | `kind` | `calls` or `mentions`, see [Calls and mentions](Calls) |
 | `file`, `line`, `excerpt` | Where it is written |
 | `step` | `number` and `title` of the numbered step, or null |

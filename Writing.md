@@ -1,4 +1,4 @@
-# Writing skills and agents
+# Writing commands, skills and agents
 
 Nothing here is required. Each row fills one part of a [page](Pages).
 
@@ -36,16 +36,18 @@ One line: `yes` or `no`, then the reason.
 
 | To show | Write | For |
 |---|---|---|
-| The summary | A first sentence of `description` that says what it does, without asides | Both |
-| "Ask for it like this" | What a person says, in double quotes, in `description`. A phrase with `...` is left out | Skills |
-| Steps, and the agents each one calls | `## 1. Title` headings; `## 2b. Title` also works | Skills |
-| "What it never does" | A `##` heading with "Never", "Avoid", "Limits" or "Fixed rules", not numbered, over a list | Both |
+| The summary | A first sentence of `description` that says what it does, without asides | All |
+| "Ask for it like this" | What a person says, in double quotes, in `description`. A phrase with `...` is left out | Commands, skills |
+| Steps, and the agents each one calls | `## 1. Title` headings; `## 2b. Title` also works | Commands, skills |
+| "What it never does" | A `##` heading with "Never", "Avoid", "Limits" or "Fixed rules", not numbered, over a list | All |
 | "What it receives" | A `##` heading with "Input" or "Inputs" over a list, one ``- `name`: text`` per line | Agents |
 | "What it returns" | A `##` heading with "Output", "Report", "Return" or "Returns" | Agents |
 | The model | `model` in the front matter; without it, the model of the session | Agents |
 | Tools and [access](Pages#pages) | `tools` in the front matter; without it, every tool | Agents |
-| "Called by" | [A sentence that hands work over, a `subagent_type`, or the caller in the description](Calls) | Both |
+| "Called by" | [A sentence that hands work over, a `subagent_type`, or the caller in the description](Calls) | All |
+| What to write after the name, and the tools used without asking | `argument-hint` and `allowed-tools` in the front matter | Commands |
+| The model of a command | `model` in the front matter | Commands |
 | "Files" | Files in the folder of the skill | Skills |
-| Links between pages | A name in backticks, or a relative link to the file | Both |
+| Links between pages | A name in backticks, or a relative link to the file | All |
 
 Task list items (`- [ ]`) are drawn as boxes.
