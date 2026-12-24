@@ -17,6 +17,8 @@ agents-atlas --version
 
 Point it at the root of a marketplace (`.claude-plugin/marketplace.json`) or of a single plugin
 (`.claude-plugin/plugin.json`).
+A repository with neither, only a `.claude` folder or `skills/`, `agents/` and `commands/` at its root, works
+too: see [Folders outside plugins](Configuration#folders-outside-plugins).
 
 ```bash
 agents-atlas build path/to/shop-plugins -o site

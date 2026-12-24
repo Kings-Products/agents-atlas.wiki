@@ -8,7 +8,7 @@ format may change between minor versions.
 | `repository` | `owner/name`, or null |
 | `ref` | Commit SHA, or null |
 | `marketplace` | `name`, `owner`, `description`, `repository`, `install`; null for a single plugin |
-| `plugins` | [Plugins](#plugins), then the [skill folders](Configuration#skill-folders) |
+| `plugins` | [Plugins](#plugins), then the [groups of folders](Configuration#folders-outside-plugins) |
 | `relations` | [Relations](#relations) |
 | `problems` | `path`, `reason`, `plugin` (set for a plugin of another repository) |
 
@@ -16,8 +16,8 @@ format may change between minor versions.
 
 | Key | Content |
 |---|---|
-| `name`, `namespace` | Name in the marketplace, and the prefix of its items; `namespace` is null for a skill folder |
-| `kind` | `folder` for a skill folder; a plugin has no such key |
+| `name`, `namespace` | Name in the marketplace, and the prefix of its items; `namespace` is null for a group of folders |
+| `kind` | `folder` for a group of folders; a plugin has no such key |
 | `version`, `description` | Text, or null |
 | `folder`, `repository`, `external`, `read`, `ref` | Where it is, and whether its files were read |
 | `install`, `updated` | Install command and date of last change, or null |

@@ -9,6 +9,7 @@
 | `agents/**/*.md`, `README.md` aside | An agent; a subfolder prefixes its name, as in `review:style` |
 | `evals/<name>/prompt.md` and `graders/` | An [eval](Evals) |
 | `agents-atlas.yml` | The [configuration](Configuration) |
+| `.claude/` and root `skills/`, `agents/`, `commands/` | With no plugin, [groups of folders](Configuration#folders-outside-plugins) |
 | `git` | Repository name, commit and dates of last change, only when the folder is the root of its git repository |
 
 The `commands`, `skills` and `agents` keys of a marketplace entry or of `plugin.json` are followed.
