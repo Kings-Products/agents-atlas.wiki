@@ -20,6 +20,8 @@ skills:
   - path: design-templates
 
 icon: docs/icon.svg
+
+llms: true
 ```
 
 ## Keys
@@ -30,6 +32,7 @@ icon: docs/icon.svg
 | `exclude` | Paths from the root left out; `*` also matches `/`, and a folder takes what is inside it |
 | `guides` | [Guides](#guides) |
 | `icon` | [Icon](#icon) |
+| `llms` | `false` leaves out the [text for AI](Output#text-for-ai): `llms.txt`, `llms-full.txt`, the Markdown copies and the pointers to them. Default: `true` |
 | `skills` | Folders of skills, see [Folders outside plugins](#folders-outside-plugins) |
 | `agents` | Folders of agents, see [Folders outside plugins](#folders-outside-plugins) |
 | `slash_commands` | Folders of slash commands, see [Folders outside plugins](#folders-outside-plugins) |

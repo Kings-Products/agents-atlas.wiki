@@ -37,8 +37,23 @@ The site is rendered in a temporary folder first, so a page that fails to render
 | With guides | `guides/index.html`, `guides/<page>.html`, their images in `guides/files/`, `assets/guides.css` |
 | Two commands, two skills or two agents with one name | `<folder>/<plugin or group>.<name>.html`, as in `skills/shop.refund.html` |
 | Styles, scripts, fonts, licences, search data, icon | `assets/` |
+| [Text for AI](#text-for-ai) | `llms.txt`, `llms-full.txt` and a `.md` beside each page but Icons |
 
 An empty `.nojekyll` is written too.
+
+## Text for AI
+
+The site is also published as text, as [llms.txt](https://llmstxt.org) describes, unless
+[`llms: false`](Configuration#keys) is in the configuration.
+
+| File | Holds |
+|---|---|
+| `llms.txt` | The name of the site, the description of the marketplace or of the only plugin, and one line for each page |
+| `llms-full.txt` | The text of every page, in the order of `llms.txt` |
+| `<page>.md` | What the page shows, as Markdown. On Flow and in the Map of a plugin, the calls, mentions and scripts are lists |
+
+Each page has a line under its title that links to its copy and to `llms-full.txt`, and names
+`llms.txt` and the copy in its head. Links between copies are relative, or start with `--base-url`.
 
 ## File names
 
